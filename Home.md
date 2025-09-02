@@ -1,0 +1,1 @@
+Welcome to the Modding Wiki for Scaccombo. Here you will learn how to add Shop items, Piece items, and Bosses. Don't know how to code in Lua? That's ok! This wiki shows you exactly how to define mechanics in Scaccombo, regardless of experience.
