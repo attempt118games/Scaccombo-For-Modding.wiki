@@ -10,6 +10,6 @@ To test your mod for Linux, run
 
 I added a debug mode for convenience. Press 1 at any point in the game to start debug mode.
 DEBUG MODE CONTROLS:
-Press [M] during a round for an instant checkmate
-Hold [P] at any time to get, like, a lot of materials and piece tokens
-Press [R] at any time to reroll the next boss
+* Press [M] during a round for an instant checkmate
+* Hold [P] at any time to get, like, a lot of materials and piece tokens
+* Press [R] at any time to reroll the next boss
