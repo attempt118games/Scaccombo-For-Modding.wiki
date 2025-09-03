@@ -11,3 +11,5 @@ Recipes are defined in recipes.lua. I left space in lines 65-71 for modded recip
  },
 
 To unlock locked recipes, run Recipes.defs.(Recipe name, in this case Glorbus).unlocked = true
+
+WARNING: If there are too many recipes unlocked at once, the board editor sidebar will look buggy.
