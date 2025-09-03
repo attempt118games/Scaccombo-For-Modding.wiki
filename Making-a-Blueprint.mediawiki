@@ -1,0 +1,12 @@
+Blueprints are fairly simple. I'll show you how they're formatted and defined in mod.lua.
+
+ Blueprint.Type{
+     name = "Very cool piece",
+     inputs = {'Pawn', 'Knight'},
+     result = PieceType.Epic,
+     resultType = PieceType.Epic
+ }
+
+The "inputs" part requires a table of two strings, it looks like this: {"string 1", "string 2"}. Both strings must be a valid name of a piece, or either A: the game will crash or B: it will be uncraftable.
+
+ To unlock a blueprint, run Blueprint.unlock(name of blueprint type in quotes) within a shop item.
