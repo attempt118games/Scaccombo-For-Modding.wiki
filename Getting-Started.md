@@ -13,3 +13,5 @@ DEBUG MODE CONTROLS:
 * Press [M] during a round for an instant checkmate
 * Hold [P] at any time to get, like, a lot of materials and piece tokens
 * Press [R] at any time to reroll the next boss
+
+NOTE that when adding a modded item, it is typically put in mod.lua unless specified otherwise.
